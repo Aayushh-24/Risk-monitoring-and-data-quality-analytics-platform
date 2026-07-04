@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.egg-info/
+.DS_Store
+.ipynb_checkpoints/
+data/db/*.db
+data/raw/*.csv
+data/clean/*.csv
+reports/generated/*
+!reports/generated/.gitkeep
+.streamlit/secrets.toml
+*.log
+.pytest_cache/
+restore_global_packages.bat

@@ -1,0 +1,293 @@
+/* =============================================================================
+   Risk Monitoring & Data Quality Analytics Platform -- Design System
+   Palette : Ink #0B132B | Canvas #F7F8FA | Steel #3A6EA5 | Risk Red #D7263D
+             Amber #F2A007 | Teal #1B998B | Violet #6C63FF
+   Type    : Inter (UI) + IBM Plex Mono (data / KPI figures)
+============================================================================= */
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+:root {
+    --ink: #0B132B;
+    --canvas: #F7F8FA;
+    --panel: #FFFFFF;
+    --slate: #1C2541;
+    --muted: #5C6784;
+    --steel: #3A6EA5;
+    --critical: #D7263D;
+    --high: #F2A007;
+    --low: #1B998B;
+    --violet: #6C63FF;
+    --border: #E4E7EE;
+}
+
+/* ---------- App shell ---------- */
+[data-testid="stAppViewContainer"] {
+    background: var(--canvas);
+}
+[data-testid="stHeader"] {
+    background: transparent;
+}
+.main .block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1280px;
+}
+
+/* ---------- Sidebar ---------- */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0B132B 0%, #121B3A 100%);
+    border-right: 1px solid #1E2A4A;
+}
+[data-testid="stSidebar"] * {
+    color: #E8ECF7 !important;
+}
+[data-testid="stSidebar"] .stRadio label, [data-testid="stSidebar"] .stSelectbox label,
+[data-testid="stSidebar"] .stMultiSelect label, [data-testid="stSidebar"] .stDateInput label,
+[data-testid="stSidebar"] .stSlider label {
+    color: #AEB9D6 !important;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+[data-testid="stSidebarNav"] a {
+    border-radius: 8px;
+    font-weight: 500;
+}
+[data-testid="stSidebarNav"] a:hover {
+    background: rgba(255,255,255,0.06);
+}
+[data-testid="stSidebar"] hr {
+    border-color: #1E2A4A;
+}
+
+/* sidebar brand block */
+.rp-brand {
+    padding: 0.25rem 0 1.1rem 0;
+    border-bottom: 1px solid #1E2A4A;
+    margin-bottom: 1rem;
+}
+.rp-brand-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px; height: 38px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #3A6EA5, #6C63FF);
+    color: white;
+    font-family: 'IBM Plex Mono', monospace;
+    font-weight: 700;
+    font-size: 1.05rem;
+    margin-bottom: 0.6rem;
+}
+.rp-brand-title {
+    font-size: 1.0rem;
+    font-weight: 700;
+    color: #F7F8FA;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+}
+.rp-brand-sub {
+    font-size: 0.72rem;
+    color: #8C9BC4;
+    margin-top: 0.15rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+.rp-sidebar-meta {
+    font-size: 0.72rem;
+    color: #7C89B0;
+    line-height: 1.6;
+}
+.rp-sidebar-meta b { color: #C9D2EC; }
+
+/* ---------- Page header ---------- */
+.rp-eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--steel);
+    margin-bottom: 0.4rem;
+}
+.rp-page-header h1 {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--ink);
+    margin: 0 0 0.3rem 0;
+    letter-spacing: -0.02em;
+}
+.rp-page-header p {
+    color: var(--muted);
+    font-size: 0.96rem;
+    margin: 0 0 1.3rem 0;
+    max-width: 720px;
+}
+
+/* ---------- KPI cards ---------- */
+.rp-kpi-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--steel);
+    border-radius: 10px;
+    padding: 0.95rem 1.1rem 0.85rem 1.1rem;
+    box-shadow: 0 1px 2px rgba(11,19,43,0.04);
+    height: 100%;
+}
+.rp-kpi-label {
+    font-size: 0.70rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 0.35rem;
+}
+.rp-kpi-value {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.1;
+}
+.rp-kpi-delta {
+    font-size: 0.74rem;
+    font-weight: 600;
+    margin-top: 0.3rem;
+}
+.rp-delta-good { color: var(--low); }
+.rp-delta-bad { color: var(--critical); }
+
+/* ---------- Section titles ---------- */
+.rp-section-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 1.6rem 0 0.7rem 0;
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+}
+.rp-section-helper {
+    font-size: 0.78rem;
+    font-weight: 400;
+    color: var(--muted);
+}
+
+/* ---------- Badges ---------- */
+.rp-badge {
+    display: inline-block;
+    padding: 0.18rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    font-family: 'IBM Plex Mono', monospace;
+    white-space: nowrap;
+}
+
+/* ---------- Alert strip ---------- */
+.rp-alert-strip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid;
+    border-radius: 8px;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+    background: white;
+}
+.rp-alert-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    animation: rp-pulse 1.8s infinite;
+}
+@keyframes rp-pulse {
+    0% { box-shadow: 0 0 0 0 rgba(215,38,61,0.45); }
+    70% { box-shadow: 0 0 0 6px rgba(215,38,61,0); }
+    100% { box-shadow: 0 0 0 0 rgba(215,38,61,0); }
+}
+
+/* ---------- Tables ---------- */
+.rp-table-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--panel);
+}
+table.rp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.84rem;
+}
+table.rp-table thead th {
+    position: sticky; top: 0;
+    background: #F2F4F9;
+    color: var(--muted);
+    text-transform: uppercase;
+    font-size: 0.70rem;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+    text-align: left;
+    padding: 0.6rem 0.8rem;
+    border-bottom: 1px solid var(--border);
+}
+table.rp-table tbody td {
+    padding: 0.55rem 0.8rem;
+    border-bottom: 1px solid #F0F1F5;
+    color: var(--slate);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.80rem;
+}
+table.rp-table tbody tr:hover {
+    background: #FAFBFD;
+}
+
+/* ---------- Empty state ---------- */
+.rp-empty-state {
+    border: 1px dashed var(--border);
+    border-radius: 10px;
+    padding: 2.2rem;
+    text-align: center;
+    color: var(--muted);
+    background: white;
+}
+.rp-empty-icon {
+    font-size: 1.6rem;
+    margin-bottom: 0.4rem;
+}
+
+/* ---------- Streamlit native widget polish ---------- */
+[data-testid="stMetric"] {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+}
+div[data-testid="stMetricValue"] {
+    font-family: 'IBM Plex Mono', monospace;
+    color: var(--ink);
+}
+.stTabs [data-baseweb="tab-list"] {
+    gap: 4px;
+}
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px 8px 0 0;
+    font-weight: 600;
+    font-size: 0.88rem;
+}
+button[kind="primary"], .stButton button {
+    border-radius: 8px;
+    font-weight: 600;
+}
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+hr {
+    border-color: var(--border);
+}
